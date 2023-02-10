@@ -4,7 +4,7 @@ user:{
 null||current logged in user info
 },
 userOwnedSpots:{
-the spots owned by the logged in user
+the spots owned by the logged in user takes the form {[spot.id]:{},...}
 }
 },
 spots{
