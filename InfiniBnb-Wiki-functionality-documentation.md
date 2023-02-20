@@ -1,0 +1,5 @@
+this is a attempt at cloning the functionality and aesthetics of the current airbnb website it is implemented using react/redux for the front end and express powers the backend.
+
+the backend api has complete CRUD functionality for several routes allowing an end user to sign up with a new account and add the info for a house or w/e they want to have represent a spot to rent, along with allowing images to be added to their spot, though currently that has not been implemented on the front end, next the ability to create bookings and reviews exist and reviews can also have images associated with them!
+
+all of these actions are supported by a relational database allowing them to pull a user's reviews,bookingss,or,spots from the server, when a user is deleted they even cascade and remove all the associated records which was an accomplishment in of itself.
